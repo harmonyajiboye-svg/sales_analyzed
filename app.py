@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 
 st.set_page_config(page_title="Sales Analysis Dashboard", page_icon="📊", layout="wide")
-st.title("📊 Sales Analysis Dashboard")
+st.title("📊 Harmony Analysis Dashboard")
 st.caption("Demo dashboard using a small, pre-analysed mock sales dataset.")
 
 @st.cache_data
